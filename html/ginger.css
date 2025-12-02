@@ -1,0 +1,47 @@
+body{
+    background-color: #5988FF;
+    font-size: 24px;
+    font-family: cursive;
+    color: rgb(255, 255, 255);
+}
+
+
+h1 {
+    font-size: 36px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-left: 600px;
+
+  animation: color-change 3s infinite;
+}
+
+@keyframes color-change {
+    0% { color: #fff175;}
+    50% { color: #8fff6d;}
+    100% { color: #fff176;}
+    }
+
+h2 {
+    color: #8fff6d;
+    font-size: 28px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+img{
+    height: 200px;
+    width: 200px;
+    margin-left: 800px;
+}
+
+h3 {
+    color: rgb(255, 176, 176);
+    font-size: 36px;
+    margin-left: 600px;
+    font-family: monospace;
+}
+
+h4 {
+    color: #FD98FB;
+    font-size: 36px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-left: 600px;
+}
